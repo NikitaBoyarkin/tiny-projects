@@ -183,6 +183,20 @@ def main() -> int:
             errors.append(
                 "manifest.json is stale — run `python scripts/build_manifest.py`"
             )
+        # The site hub reads a copy of the manifest (ADR 0008); when the site
+        # repo sits next to this one, keep the copy in sync.
+        site_copy = (
+            ROOT.parent
+            / "NikitaBoyarkin.github.io"
+            / "src"
+            / "data"
+            / "tiny-manifest.json"
+        )
+        if site_copy.is_file() and site_copy.read_text(encoding="utf-8") != rendered:
+            errors.append(
+                "site copy src/data/tiny-manifest.json is stale — "
+                "copy manifest.json into the site repo and run `bun run tiny:hub`"
+            )
 
     if errors:
         print(f"tiny: {len(errors)} error(s):")
