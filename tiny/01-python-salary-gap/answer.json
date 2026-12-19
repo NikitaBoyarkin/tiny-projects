@@ -1,10 +1,12 @@
 {
   "id": "01-python-salary-gap",
   "question": {
-    "ru": "Насколько выше вилка аналитика в вакансиях, где упомянут Python?"
+    "ru": "Насколько выше вилка аналитика в вакансиях, где упомянут Python?",
+    "en": "How much higher is an analyst's salary range when Python is mentioned?"
   },
   "answer": {
-    "ru": "В 3,2 раза выше: медиана 450 000 ₽ с Python против 139 838 ₽ без него, но почти весь разрыв даёт одна компания — без «Алабуги» 158 200 ₽ против 139 838 ₽, это всего +13%."
+    "ru": "В 3,2 раза выше: медиана 450 000 ₽ с Python против 139 838 ₽ без него, но почти весь разрыв даёт одна компания — без «Алабуги» 158 200 ₽ против 139 838 ₽, это всего +13%.",
+    "en": "3.2 times higher: the median is 450 000 ₽ with Python versus 139 838 ₽ without it, but almost the whole gap comes from one company — without Alabuga it is 158 200 ₽ versus 139 838 ₽, just +13%."
   },
   "display": "450 000 ₽",
   "value": 450000.0,

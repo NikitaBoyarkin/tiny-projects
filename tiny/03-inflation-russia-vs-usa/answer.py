@@ -39,15 +39,21 @@ def main() -> None:
     ratio = ru_mult / us_mult
 
     ratio_text = f"{ratio:.1f}".replace(".", ",")
+    ratio_en = f"{ratio:.1f}"
     payload = {
         "id": HERE.name,
         "question": {
             "ru": "Насколько сильнее выросли цены в России, чем в США, за 2014–2024 годы?",
+            "en": "How much faster did prices rise in Russia than in the United States over 2014–2024?",
         },
         "answer": {
             "ru": (
                 f"Цены в России выросли на {pct(ru_growth)}, в США — на {pct(us_growth)} — "
                 f"в {ratio_text} раза сильнее."
+            ),
+            "en": (
+                f"Prices rose {pct(ru_growth)} in Russia and {pct(us_growth)} in the United States — "
+                f"{ratio_en} times faster."
             ),
         },
         "display": pct(ru_growth),

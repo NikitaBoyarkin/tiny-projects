@@ -50,12 +50,18 @@ def main() -> None:
         "id": HERE.name,
         "question": {
             "ru": "Насколько реально рубль ослаб к доллару за 2014–2024 годы?",
+            "en": "How much has the ruble really weakened against the dollar over 2014–2024?",
         },
         "answer": {
             "ru": (
                 f"С поправкой на инфляцию двух стран — на {pct(real_drop)}, "
                 f"хотя номинально — на {pct(nominal_drop)}: "
                 f"{rub(fx0)} → {rub(fx1)} ₽ за доллар."
+            ),
+            "en": (
+                f"Adjusted for both countries' inflation — by {pct(real_drop)}, "
+                f"though nominally by {pct(nominal_drop)}: "
+                f"{rub(fx0)} → {rub(fx1)} ₽ per dollar."
             ),
         },
         "display": pct(real_drop),

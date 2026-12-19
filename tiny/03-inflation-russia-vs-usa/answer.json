@@ -1,10 +1,12 @@
 {
   "id": "03-inflation-russia-vs-usa",
   "question": {
-    "ru": "Насколько сильнее выросли цены в России, чем в США, за 2014–2024 годы?"
+    "ru": "Насколько сильнее выросли цены в России, чем в США, за 2014–2024 годы?",
+    "en": "How much faster did prices rise in Russia than in the United States over 2014–2024?"
   },
   "answer": {
-    "ru": "Цены в России выросли на 98,5%, в США — на 32,5% — в 1,5 раза сильнее."
+    "ru": "Цены в России выросли на 98,5%, в США — на 32,5% — в 1,5 раза сильнее.",
+    "en": "Prices rose 98,5% in Russia and 32,5% in the United States — 1.5 times faster."
   },
   "display": "98,5%",
   "value": 98.49,

@@ -49,10 +49,12 @@ def main() -> None:
     ratio_clean = med_py_clean / med_nopy_clean
 
     ratio_text = f"{ratio:.1f}".replace(".", ",")
+    ratio_en = f"{ratio:.1f}"
     payload = {
         "id": HERE.name,
         "question": {
             "ru": "Насколько выше вилка аналитика в вакансиях, где упомянут Python?",
+            "en": "How much higher is an analyst's salary range when Python is mentioned?",
         },
         "answer": {
             "ru": (
@@ -60,6 +62,12 @@ def main() -> None:
                 f"{rub(med_nopy)} без него, но почти весь разрыв даёт одна компания — "
                 f"без «Алабуги» {rub(med_py_clean)} против {rub(med_nopy_clean)}, "
                 f"это всего +{pct((ratio_clean - 1) * 100)}."
+            ),
+            "en": (
+                f"{ratio_en} times higher: the median is {rub(med_py)} with Python "
+                f"versus {rub(med_nopy)} without it, but almost the whole gap comes "
+                f"from one company — without Alabuga it is {rub(med_py_clean)} versus "
+                f"{rub(med_nopy_clean)}, just +{pct((ratio_clean - 1) * 100)}."
             ),
         },
         "display": rub(med_py),
