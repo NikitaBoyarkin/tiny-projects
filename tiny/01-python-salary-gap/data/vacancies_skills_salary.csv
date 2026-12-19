@@ -1,0 +1,56 @@
+vacancy_id,company,salary_mid_rub,skills
+137569783,ФГАНУ Центр информационных технологий и систем органов исполнительной власти,180000,SQL
+137856633,Чеки из Аптеки,158200,SQL
+138353918,АНО Проектный офис по Развитию Туризма и Гостеприимства Москвы,198000,ClickHouse;PostgreSQL;Python;Superset
+138647478,Vedexx,101700,Excel
+138828353,МОНЕТА,152550,ClickHouse;ETL;SQL
+139016098,ПромоДата,129950,Excel
+139299177,WMT,242950,Airflow;Git;Kafka;PostgreSQL;SQL;Spark
+139313716,VIGO,135600,Excel
+139388141,"Алабуга, ОЭЗ ППТ",450000,Airflow;Kafka;Pandas;Python;SQL;Spark;dbt
+139388142,"Алабуга, ОЭЗ ППТ",450000,Airflow;Kafka;Pandas;Python;SQL;Spark;dbt
+139388143,"Алабуга, ОЭЗ ППТ",450000,Airflow;Kafka;Pandas;Python;SQL;Spark;dbt
+139388144,"Алабуга, ОЭЗ ППТ",450000,Airflow;Kafka;Pandas;Python;SQL;Spark;dbt
+139388145,"Алабуга, ОЭЗ ППТ",450000,Airflow;Kafka;Pandas;Python;SQL;Spark;dbt
+139388146,"Алабуга, ОЭЗ ППТ",450000,Airflow;Kafka;Pandas;Python;SQL;Spark;dbt
+139388147,"Алабуга, ОЭЗ ППТ",450000,Airflow;Kafka;Pandas;Python;SQL;Spark;dbt
+139388148,"Алабуга, ОЭЗ ППТ",450000,Airflow;Kafka;Pandas;Python;SQL;Spark;dbt
+139388149,"Алабуга, ОЭЗ ППТ",450000,Airflow;Kafka;Pandas;Python;SQL;Spark;dbt
+139388150,"Алабуга, ОЭЗ ППТ",450000,Airflow;Kafka;Pandas;Python;SQL;Spark;dbt
+139388151,"Алабуга, ОЭЗ ППТ",450000,Airflow;Kafka;Pandas;Python;SQL;Spark;dbt
+139388152,"Алабуга, ОЭЗ ППТ",450000,Airflow;Kafka;Pandas;Python;SQL;Spark;dbt
+139388153,"Алабуга, ОЭЗ ППТ",450000,Airflow;Kafka;Pandas;Python;SQL;Spark;dbt
+139388154,"Алабуга, ОЭЗ ППТ",450000,Airflow;Kafka;Pandas;Python;SQL;Spark;dbt
+139388155,"Алабуга, ОЭЗ ППТ",450000,Airflow;Kafka;Pandas;Python;SQL;Spark;dbt
+139388156,"Алабуга, ОЭЗ ППТ",450000,Airflow;Kafka;Pandas;Python;SQL;Spark;dbt
+139465903,ТАРГОН (TARGON GLOBAL TRADER),90400,Excel
+139477442,Велесстрой,271200,Airflow;Power BI;Python;SQL
+139571579,Снэп АйТи,200000,SQL
+139616595,Selecty,282500,ETL;SQL
+139694472,A La Carte,226000,SQL
+139699730,Soul in the Bowl,124300,Статистика;Яндекс.Метрика
+139706967,Denero,129950,Excel;Google Analytics;Python;Яндекс.Метрика
+139730623,Онлайн Дата,158200,Google Analytics;Яндекс.Метрика
+139781126,Грузовичкоф,135600,Python;SQL
+139828392,Коллегия Юристов Финансист,124300,Яндекс.Метрика
+139868718,Китайская Строительная Компания,135600,Excel
+139868773,Китайская Строительная Компания,135600,Excel
+139876472,Этажи Федеральная компания,135600,SQL
+139910540,evrone.ru,316400,Power BI;Python;SQL;Tableau
+139931564,Фламида,144075,Яндекс.Метрика
+139964787,ВсеИнструменты.ру,300000,Python;SQL
+139985206,ROSSKO,245000,SQL
+140004132,ГБУЗ АО МИАЦ,52500,Excel;PostgreSQL;Python;SQL
+140007876,MARSHALL,158200,Git;Python;SQL
+140014516,Компания Ю-Терм (ООО Ю-Терм Регионы),75000,1С
+140016249,RedLab,345000,A/B-тест;AppMetrica;ClickHouse;PostgreSQL;Python;SQL;Яндекс.Метрика
+140049723,ПОКОЛЕНИЕ ТРЕНДОВ,79100,Python;SQL
+140088188,Аптеки Плюс,89000,Power BI;Python;SQL
+140111729,Группа компаний РБЕ (RBE Group),203400,Excel;Power BI;SQL
+140124648,ГРУППА КОМПАНИЙ БИОЭН,226000,1С;Excel;Power BI;SQL
+140160013,МирВрача,113000,Excel;Google Analytics;Яндекс.Метрика
+140164487,Gravity Field,322050,A/B-тест;Продуктовые метрики
+140165182,Интерлизинг,200000,1С;Excel;Python;SQL
+140179185,Павлова Екатерина Игоревна,73450,Python;SQL;Продуктовые метрики
+140200515,"К Телеком,ООО",79100,Excel
+140235195,ЖМИ5.РФ,73450,Excel
